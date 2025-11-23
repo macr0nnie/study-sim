@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://vglaqvqp5j2t"]
+
+[ext_resource type="PackedScene" uid="uid://c4yc1ut8iskgv" path="res://assets/bedroom1.fbx" id="1_pq088"]
+
+[node name="bedroom1" instance=ExtResource("1_pq088")]
+
+[node name="Light" parent="." index="1"]
+visible = false

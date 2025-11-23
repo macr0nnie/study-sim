@@ -1,0 +1,82 @@
+[gd_scene load_steps=5 format=3 uid="uid://do7ohjj6y41tg"]
+
+[ext_resource type="Script" uid="uid://dkr276y4cljc1" path="res://scripts/pomodro_manager.gd" id="1_ss40a"]
+[ext_resource type="Script" uid="uid://8cksoqeq50h8" path="res://Pomodoro_Controls.cs" id="2_5pnwp"]
+
+[sub_resource type="SystemFont" id="SystemFont_u6kxi"]
+subpixel_positioning = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_ss40a"]
+font = SubResource("SystemFont_u6kxi")
+font_size = 60
+
+[node name="Timer_Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath("HBoxContainer/Button")
+focus_neighbor_right = NodePath("HBoxContainer/Button3")
+focus_neighbor_bottom = NodePath("HBoxContainer/Button")
+focus_next = NodePath("HBoxContainer/Button")
+focus_previous = NodePath("HBoxContainer/Button2")
+focus_mode = 2
+script = ExtResource("1_ss40a")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -92.5
+offset_right = 92.5
+offset_bottom = 83.0
+grow_horizontal = 2
+text = "Timer:"
+label_settings = SubResource("LabelSettings_ss40a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CheckButton" type="CheckButton" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -12.0
+offset_right = 44.0
+offset_bottom = 12.0
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -76.0
+offset_top = -40.0
+offset_right = 76.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Button" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+text = "Start"
+script = ExtResource("2_5pnwp")
+
+[node name="Button2" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+text = "Stop"
+
+[node name="Button3" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+text = "Pause
+"
